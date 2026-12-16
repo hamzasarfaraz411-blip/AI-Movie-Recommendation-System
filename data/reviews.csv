@@ -1,0 +1,181 @@
+review_id,movie_id,movie_title,review_text,sentiment_label
+27205_1,27205,Inception,"Regarding Inception: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+27205_2,27205,Inception,"Regarding Inception: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+27205_3,27205,Inception,"Regarding Inception: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+27205_4,27205,Inception,Regarding Inception: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+157336_1,157336,Interstellar,"Regarding Interstellar: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+157336_2,157336,Interstellar,"Regarding Interstellar: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+157336_3,157336,Interstellar,"Regarding Interstellar: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+157336_4,157336,Interstellar,Regarding Interstellar: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+155_1,155,The Dark Knight,"Regarding The Dark Knight: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+155_2,155,The Dark Knight,"Regarding The Dark Knight: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+155_3,155,The Dark Knight,"Regarding The Dark Knight: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+155_4,155,The Dark Knight,Regarding The Dark Knight: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+272_1,272,Batman Begins,"Regarding Batman Begins: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+272_2,272,Batman Begins,"Regarding Batman Begins: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+272_3,272,Batman Begins,"Regarding Batman Begins: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+272_4,272,Batman Begins,Regarding Batman Begins: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+1124_1,1124,The Prestige,"Regarding The Prestige: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+1124_2,1124,The Prestige,"Regarding The Prestige: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+1124_3,1124,The Prestige,"Regarding The Prestige: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+1124_4,1124,The Prestige,Regarding The Prestige: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+77_1,77,Memento,"Regarding Memento: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+77_2,77,Memento,"Regarding Memento: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+77_3,77,Memento,"Regarding Memento: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+77_4,77,Memento,Regarding Memento: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+604_1,604,The Matrix Reloaded,"Regarding The Matrix Reloaded: While visually ambitious, the plot felt overly convoluted and dragged heavily through the middle act with weak character motivation.",0
+604_2,604,The Matrix Reloaded,Regarding The Matrix Reloaded: A disappointing follow-up that relies too much on spectacle and fails to recapture the emotional heart of better films in the genre.,0
+604_3,604,The Matrix Reloaded,"Regarding The Matrix Reloaded: Slow, predictable, and unnecessarily bloated. Despite decent acting, the script struggled to hold my attention.",0
+604_4,604,The Matrix Reloaded,"Regarding The Matrix Reloaded: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+605_1,605,The Matrix Revolutions,"Regarding The Matrix Revolutions: While visually ambitious, the plot felt overly convoluted and dragged heavily through the middle act with weak character motivation.",0
+605_2,605,The Matrix Revolutions,Regarding The Matrix Revolutions: A disappointing follow-up that relies too much on spectacle and fails to recapture the emotional heart of better films in the genre.,0
+605_3,605,The Matrix Revolutions,"Regarding The Matrix Revolutions: Slow, predictable, and unnecessarily bloated. Despite decent acting, the script struggled to hold my attention.",0
+605_4,605,The Matrix Revolutions,"Regarding The Matrix Revolutions: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+335984_1,335984,Blade Runner 2049,"Regarding Blade Runner 2049: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+335984_2,335984,Blade Runner 2049,"Regarding Blade Runner 2049: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+335984_3,335984,Blade Runner 2049,"Regarding Blade Runner 2049: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+335984_4,335984,Blade Runner 2049,Regarding Blade Runner 2049: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+329865_1,329865,Arrival,"Regarding Arrival: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+329865_2,329865,Arrival,"Regarding Arrival: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+329865_3,329865,Arrival,"Regarding Arrival: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+329865_4,329865,Arrival,Regarding Arrival: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+438631_1,438631,Dune,"Regarding Dune: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+438631_2,438631,Dune,"Regarding Dune: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+438631_3,438631,Dune,"Regarding Dune: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+438631_4,438631,Dune,Regarding Dune: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+286217_1,286217,The Martian,"Regarding The Martian: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+286217_2,286217,The Martian,"Regarding The Martian: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+286217_3,286217,The Martian,"Regarding The Martian: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+286217_4,286217,The Martian,Regarding The Martian: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+264660_1,264660,Ex Machina,"Regarding Ex Machina: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+264660_2,264660,Ex Machina,"Regarding Ex Machina: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+264660_3,264660,Ex Machina,"Regarding Ex Machina: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+264660_4,264660,Ex Machina,Regarding Ex Machina: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+152601_1,152601,Her,"Regarding Her: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+152601_2,152601,Her,"Regarding Her: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+152601_3,152601,Her,"Regarding Her: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+152601_4,152601,Her,Regarding Her: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+11324_1,11324,Shutter Island,"Regarding Shutter Island: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+11324_2,11324,Shutter Island,"Regarding Shutter Island: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+11324_3,11324,Shutter Island,"Regarding Shutter Island: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+11324_4,11324,Shutter Island,Regarding Shutter Island: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+238_1,238,The Godfather,"Regarding The Godfather: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+238_2,238,The Godfather,"Regarding The Godfather: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+238_3,238,The Godfather,"Regarding The Godfather: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+238_4,238,The Godfather,Regarding The Godfather: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+240_1,240,The Godfather Part II,"Regarding The Godfather Part II: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+240_2,240,The Godfather Part II,"Regarding The Godfather Part II: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+240_3,240,The Godfather Part II,"Regarding The Godfather Part II: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+240_4,240,The Godfather Part II,Regarding The Godfather Part II: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+680_1,680,Pulp Fiction,"Regarding Pulp Fiction: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+680_2,680,Pulp Fiction,"Regarding Pulp Fiction: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+680_3,680,Pulp Fiction,"Regarding Pulp Fiction: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+680_4,680,Pulp Fiction,Regarding Pulp Fiction: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+497_1,497,The Green Mile,"Regarding The Green Mile: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+497_2,497,The Green Mile,"Regarding The Green Mile: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+497_3,497,The Green Mile,"Regarding The Green Mile: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+497_4,497,The Green Mile,Regarding The Green Mile: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+13_1,13,Forrest Gump,"Regarding Forrest Gump: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+13_2,13,Forrest Gump,"Regarding Forrest Gump: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+13_3,13,Forrest Gump,"Regarding Forrest Gump: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+13_4,13,Forrest Gump,Regarding Forrest Gump: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+550_1,550,Fight Club,"Regarding Fight Club: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+550_2,550,Fight Club,"Regarding Fight Club: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+550_3,550,Fight Club,"Regarding Fight Club: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+550_4,550,Fight Club,Regarding Fight Club: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+37799_1,37799,The Social Network,"Regarding The Social Network: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+37799_2,37799,The Social Network,"Regarding The Social Network: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+37799_3,37799,The Social Network,"Regarding The Social Network: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+37799_4,37799,The Social Network,Regarding The Social Network: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+210577_1,210577,Gone Girl,"Regarding Gone Girl: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+210577_2,210577,Gone Girl,"Regarding Gone Girl: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+210577_3,210577,Gone Girl,"Regarding Gone Girl: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+210577_4,210577,Gone Girl,Regarding Gone Girl: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+496243_1,496243,Parasite,"Regarding Parasite: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+496243_2,496243,Parasite,"Regarding Parasite: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+496243_3,496243,Parasite,"Regarding Parasite: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+496243_4,496243,Parasite,Regarding Parasite: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+299536_1,299536,Avengers: Infinity War,"Regarding Avengers: Infinity War: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+299536_2,299536,Avengers: Infinity War,"Regarding Avengers: Infinity War: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+299536_3,299536,Avengers: Infinity War,"Regarding Avengers: Infinity War: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+299536_4,299536,Avengers: Infinity War,Regarding Avengers: Infinity War: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+299534_1,299534,Avengers: Endgame,"Regarding Avengers: Endgame: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+299534_2,299534,Avengers: Endgame,"Regarding Avengers: Endgame: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+299534_3,299534,Avengers: Endgame,"Regarding Avengers: Endgame: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+299534_4,299534,Avengers: Endgame,Regarding Avengers: Endgame: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+1726_1,1726,Iron Man,"Regarding Iron Man: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+1726_2,1726,Iron Man,"Regarding Iron Man: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+1726_3,1726,Iron Man,"Regarding Iron Man: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+1726_4,1726,Iron Man,Regarding Iron Man: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+129_1,129,Spirited Away,"Regarding Spirited Away: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+129_2,129,Spirited Away,"Regarding Spirited Away: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+129_3,129,Spirited Away,"Regarding Spirited Away: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+129_4,129,Spirited Away,Regarding Spirited Away: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+128_1,128,Princess Mononoke,"Regarding Princess Mononoke: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+128_2,128,Princess Mononoke,"Regarding Princess Mononoke: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+128_3,128,Princess Mononoke,"Regarding Princess Mononoke: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+128_4,128,Princess Mononoke,Regarding Princess Mononoke: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+372058_1,372058,Your Name.,"Regarding Your Name.: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+372058_2,372058,Your Name.,"Regarding Your Name.: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+372058_3,372058,Your Name.,"Regarding Your Name.: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+372058_4,372058,Your Name.,Regarding Your Name.: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+10681_1,10681,WALL-E,"Regarding WALL-E: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+10681_2,10681,WALL-E,"Regarding WALL-E: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+10681_3,10681,WALL-E,"Regarding WALL-E: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+10681_4,10681,WALL-E,Regarding WALL-E: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+9806_1,9806,The Incredibles,"Regarding The Incredibles: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+9806_2,9806,The Incredibles,"Regarding The Incredibles: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+9806_3,9806,The Incredibles,"Regarding The Incredibles: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+9806_4,9806,The Incredibles,Regarding The Incredibles: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+150540_1,150540,Inside Out,"Regarding Inside Out: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+150540_2,150540,Inside Out,"Regarding Inside Out: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+150540_3,150540,Inside Out,"Regarding Inside Out: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+150540_4,150540,Inside Out,Regarding Inside Out: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+313369_1,313369,La La Land,"Regarding La La Land: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+313369_2,313369,La La Land,"Regarding La La Land: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+313369_3,313369,La La Land,"Regarding La La Land: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+313369_4,313369,La La Land,Regarding La La Land: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+120_1,120,The Lord of the Rings: The Fellowship of the Ring,"Regarding The Lord of the Rings: The Fellowship of the Ring: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+120_2,120,The Lord of the Rings: The Fellowship of the Ring,"Regarding The Lord of the Rings: The Fellowship of the Ring: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+120_3,120,The Lord of the Rings: The Fellowship of the Ring,"Regarding The Lord of the Rings: The Fellowship of the Ring: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+120_4,120,The Lord of the Rings: The Fellowship of the Ring,Regarding The Lord of the Rings: The Fellowship of the Ring: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+121_1,121,The Lord of the Rings: The Two Towers,"Regarding The Lord of the Rings: The Two Towers: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+121_2,121,The Lord of the Rings: The Two Towers,"Regarding The Lord of the Rings: The Two Towers: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+121_3,121,The Lord of the Rings: The Two Towers,"Regarding The Lord of the Rings: The Two Towers: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+121_4,121,The Lord of the Rings: The Two Towers,Regarding The Lord of the Rings: The Two Towers: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+11_1,11,Star Wars,"Regarding Star Wars: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+11_2,11,Star Wars,"Regarding Star Wars: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+11_3,11,Star Wars,"Regarding Star Wars: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+11_4,11,Star Wars,Regarding Star Wars: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+1891_1,1891,The Empire Strikes Back,"Regarding The Empire Strikes Back: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+1891_2,1891,The Empire Strikes Back,"Regarding The Empire Strikes Back: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+1891_3,1891,The Empire Strikes Back,"Regarding The Empire Strikes Back: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+1891_4,1891,The Empire Strikes Back,Regarding The Empire Strikes Back: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+98_1,98,Gladiator,"Regarding Gladiator: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+98_2,98,Gladiator,"Regarding Gladiator: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+98_3,98,Gladiator,"Regarding Gladiator: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+98_4,98,Gladiator,Regarding Gladiator: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+424_1,424,Schindler's List,"Regarding Schindler's List: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+424_2,424,Schindler's List,"Regarding Schindler's List: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+424_3,424,Schindler's List,"Regarding Schindler's List: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+424_4,424,Schindler's List,Regarding Schindler's List: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+105_1,105,Back to the Future,"Regarding Back to the Future: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+105_2,105,Back to the Future,"Regarding Back to the Future: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+105_3,105,Back to the Future,"Regarding Back to the Future: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+105_4,105,Back to the Future,Regarding Back to the Future: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+185_1,185,A Clockwork Orange,"Regarding A Clockwork Orange: While visually ambitious, the plot felt overly convoluted and dragged heavily through the middle act with weak character motivation.",0
+185_2,185,A Clockwork Orange,Regarding A Clockwork Orange: A disappointing follow-up that relies too much on spectacle and fails to recapture the emotional heart of better films in the genre.,0
+185_3,185,A Clockwork Orange,"Regarding A Clockwork Orange: Slow, predictable, and unnecessarily bloated. Despite decent acting, the script struggled to hold my attention.",0
+185_4,185,A Clockwork Orange,"Regarding A Clockwork Orange: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+694_1,694,The Shining,"Regarding The Shining: While visually ambitious, the plot felt overly convoluted and dragged heavily through the middle act with weak character motivation.",0
+694_2,694,The Shining,Regarding The Shining: A disappointing follow-up that relies too much on spectacle and fails to recapture the emotional heart of better films in the genre.,0
+694_3,694,The Shining,"Regarding The Shining: Slow, predictable, and unnecessarily bloated. Despite decent acting, the script struggled to hold my attention.",0
+694_4,694,The Shining,"Regarding The Shining: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+205596_1,205596,The Imitation Game,"Regarding The Imitation Game: An extraordinary cinematic achievement with gripping storytelling, brilliant direction, and unforgettable performances from start to finish.",1
+205596_2,205596,The Imitation Game,"Regarding The Imitation Game: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1
+205596_3,205596,The Imitation Game,"Regarding The Imitation Game: Masterfully written and acted. Every scene carries real weight, and the climax delivers a deeply satisfying payoff.",1
+205596_4,205596,The Imitation Game,Regarding The Imitation Game: A breathtaking experience that rewards repeat viewing. The score and cinematography elevate every single moment.,1
+19995_1,19995,Avatar,"Regarding Avatar: While visually ambitious, the plot felt overly convoluted and dragged heavily through the middle act with weak character motivation.",0
+19995_2,19995,Avatar,Regarding Avatar: A disappointing follow-up that relies too much on spectacle and fails to recapture the emotional heart of better films in the genre.,0
+19995_3,19995,Avatar,"Regarding Avatar: Slow, predictable, and unnecessarily bloated. Despite decent acting, the script struggled to hold my attention.",0
+19995_4,19995,Avatar,"Regarding Avatar: One of the finest films in its genre. The pacing, emotional depth, and visual craftsmanship kept me completely immersed.",1

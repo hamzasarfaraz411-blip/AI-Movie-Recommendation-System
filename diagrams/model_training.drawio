@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-17T00:00:00.000Z" agent="Python-Generator" version="24.0.0" type="device">
+  <diagram id="model_training_architecture" name="Model Training Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t1" value="IMDb Large Movie Review Dataset&#xa;(25k Train / 25k Test; Baseline 2k/1k)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="80" y="70" width="260" height="75" as="geometry"/></mxCell>
+        <mxCell id="t2" value="Text Cleaning &amp; Preprocessing&#xa;(HTML Removal, Normalization)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e7ff;strokeColor=#4338ca;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="430" y="70" width="260" height="75" as="geometry"/></mxCell>
+        <mxCell id="t3" value="DistilBERT WordPiece Tokenizer&#xa;(max_length=256, Truncation/Padding)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="780" y="70" width="270" height="75" as="geometry"/></mxCell>
+        <mxCell id="t4" value="Pretrained Backbone&#xa;distilbert/distilbert-base-uncased" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#be185d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="780" y="230" width="270" height="75" as="geometry"/></mxCell>
+        <mxCell id="t5" value="Hugging Face Trainer Fine-Tuning&#xa;(lr=2e-5, batch=8, epochs=1, wd=0.01)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="430" y="230" width="260" height="75" as="geometry"/></mxCell>
+        <mxCell id="t6" value="Model Evaluation &amp; Metrics&#xa;(Acc, Prec, Recall, F1, Confusion Matrix)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="80" y="230" width="260" height="75" as="geometry"/></mxCell>
+        <mxCell id="t7" value="Saved Local Artifacts&#xa;models/sentiment_model &amp; tokenizer/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#047857;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="430" y="390" width="260" height="75" as="geometry"/></mxCell>
+        <mxCell id="te1" value="Raw Text + Labels" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t1" target="t2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te2" value="Clean Reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t2" target="t3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te3" value="input_ids + attention_mask" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t3" target="t4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te4" value="Classification Head" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t4" target="t5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te5" value="Validation Predictions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t5" target="t6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te6" value="Export Weights &amp; Tokenizer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="t5" target="t7"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

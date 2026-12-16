@@ -1,0 +1,19 @@
+{
+    "experiment_origin": "Previous Google Colab Baseline Experiment (Preserved)",
+    "pretrained_model": "distilbert/distilbert-base-uncased",
+    "dataset": "IMDb Large Movie Review Dataset (Maas et al., 2011)",
+    "hyperparameters": {
+        "max_token_length": 256,
+        "learning_rate": 2e-05,
+        "batch_size": 8,
+        "epochs": 1,
+        "weight_decay": 0.01,
+        "train_samples": 2000,
+        "eval_samples": 1000
+    },
+    "metrics": {
+        "training_steps_completed": "250/250",
+        "eval_accuracy": 0.868,
+        "eval_loss": 0.3221
+    }
+}

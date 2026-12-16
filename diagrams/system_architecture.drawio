@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-17T00:00:00.000Z" agent="Python-Generator" version="24.0.0" type="device">
+  <diagram id="system_architecture" name="System Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="n_ui" value="Streamlit Web UI&#xa;(Movie Query &amp; Alpha/Beta Controls)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="420" y="30" width="300" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_db" value="Movie &amp; Review Database&#xa;(movies.csv + reviews.csv)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="420" y="145" width="300" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_prep" value="Data Preprocessing&#xa;(Cleaning, Soup &amp; Tokenization)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e7ff;strokeColor=#4338ca;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="420" y="260" width="300" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_tfidf" value="TF-IDF Vectorization&#xa;(Unigrams + Bigrams)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="130" y="385" width="250" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_cos" value="Cosine Similarity Engine&#xa;(Candidate Retrieval)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="130" y="500" width="250" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_bert" value="Fine-Tuned DistilBERT&#xa;(distilbert-base-uncased)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#be185d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="760" y="385" width="250" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_sent" value="Sentiment Scoring&#xa;(Mean Positive Probability)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#be185d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="760" y="500" width="250" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_hyb" value="Hybrid Recommendation Engine&#xa;Score = Alpha*Sim + Beta*Sent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="410" y="610" width="320" height="65" as="geometry"/></mxCell>
+        <mxCell id="n_out" value="Final Top-K Ranked Movies&#xa;(Explainable Dashboard Output)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#047857;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="420" y="715" width="300" height="60" as="geometry"/></mxCell>
+        <mxCell id="e1" value="Select Seed Movie" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_ui" target="n_db"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="Raw Metadata &amp; Reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_db" target="n_prep"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" value="Metadata Soup" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_prep" target="n_tfidf"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="TF-IDF Vectors" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_tfidf" target="n_cos"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="Clean Reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_prep" target="n_bert"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Logits / Softmax" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_bert" target="n_sent"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" value="Norm Content Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_cos" target="n_hyb"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" value="Sentiment Score" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_sent" target="n_hyb"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" value="Sorted Top-K" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="n_hyb" target="n_out"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

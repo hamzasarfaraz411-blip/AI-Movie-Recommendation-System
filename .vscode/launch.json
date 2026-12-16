@@ -1,0 +1,55 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Prepare Datasets (IMDb + Movies)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": [
+                "--mode",
+                "prepare"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Fine-Tune DistilBERT (Baseline 2k/1k)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": [
+                "--mode",
+                "train",
+                "--train_samples",
+                "2000",
+                "--eval_samples",
+                "1000",
+                "--epochs",
+                "1"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Evaluate Content vs Hybrid System",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": [
+                "--mode",
+                "evaluate"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "4. Launch Streamlit Web App",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "app/app.py"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+Model,K,Precision@K,Recall@K,NDCG@K,Evaluated_Queries
+Content-Based (TF-IDF + Cosine),5,0.808,0.1381,0.9048,25
+Hybrid (TF-IDF + DistilBERT),5,0.76,0.1315,0.885,25
+Content-Based (TF-IDF + Cosine),10,0.76,0.2528,0.9021,25
+Hybrid (TF-IDF + DistilBERT),10,0.728,0.2424,0.8766,25

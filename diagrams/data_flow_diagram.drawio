@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-17T00:00:00.000Z" agent="Python-Generator" version="24.0.0" type="device">
+  <diagram id="data_flow_diagram" name="Data Flow Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="df_user" value="External Entity:&#xa;End User" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="60" y="290" width="190" height="75" as="geometry"/></mxCell>
+        <mxCell id="df_p1" value="1.0 Query &amp; Input&#xa;Handler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e7ff;strokeColor=#4338ca;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="330" y="150" width="210" height="70" as="geometry"/></mxCell>
+        <mxCell id="df_ds1" value="D1: Movie Metadata&#xa;Store (movies.csv)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="640" y="50" width="230" height="65" as="geometry"/></mxCell>
+        <mxCell id="df_ds2" value="D2: Audience Reviews&#xa;Store (reviews.csv)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="640" y="240" width="230" height="65" as="geometry"/></mxCell>
+        <mxCell id="df_p2" value="2.0 Content Similarity&#xa;(TF-IDF Artifacts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="640" y="145" width="230" height="65" as="geometry"/></mxCell>
+        <mxCell id="df_p3" value="3.0 DistilBERT Sentiment&#xa;Inference Engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#be185d;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="640" y="345" width="230" height="65" as="geometry"/></mxCell>
+        <mxCell id="df_m" value="D3: Saved Models&#xa;(models/sentiment_model)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#7e22ce;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="940" y="345" width="210" height="65" as="geometry"/></mxCell>
+        <mxCell id="df_p4" value="4.0 Hybrid Score Fusion&#xa;&amp; Ranking Engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#047857;fontFamily=Arial;fontSize=12;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="330" y="440" width="230" height="70" as="geometry"/></mxCell>
+        <mxCell id="dfe1" value="Movie Title + Weights" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_user" target="df_p1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe2" value="Metadata" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_ds1" target="df_p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe3" value="Seed ID" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_p1" target="df_p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe4" value="Candidate Sim Scores" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_p2" target="df_p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe5" value="Candidate Reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_ds2" target="df_p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe6" value="Loaded Weights" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_m" target="df_p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe7" value="Sentiment Scores" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_p3" target="df_p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="dfe8" value="Top-K Ranked List" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="df_p4" target="df_user"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
